@@ -3,7 +3,7 @@
 
 <!-- PROFILE VIEW AND FOLLOWERS -->
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Biurons&label=Profile_views&color=0ED7FF&style=flat" alt="profile-views-count"/>
+  <img src="https://komarev.com/ghpvc/?username=Biurons&label=Profile_views&color=FF8EAA&style=flat" alt="profile-views-count"/>
 </p>
 
 <!-- QUICK INTRO ABOUT ME -->
